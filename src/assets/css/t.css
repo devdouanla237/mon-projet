@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.admin-container {
+    padding: 30px;
+}
+
+.admin-header {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.admin-header h1 {
+    color: #2563eb;
+}
+
+.admin-content {
+    margin-top: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+}
